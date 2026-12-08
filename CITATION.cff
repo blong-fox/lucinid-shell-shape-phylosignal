@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "lucinid-shell-shape-phylosignal: R code for testing phylogenetic signal in lucinid shell shape"
+authors:
+  - family-names: Long-Fox
+    given-names: Brooke
+    orcid: "https://orcid.org/0000-0002-2718-647X"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/blong-fox/lucinid-shell-shape-phylosignal"
+abstract: >-
+  R scripts and data for a geometric morphometric analysis of shell shape
+  in Lucinidae (Bivalvia). The scripts superimpose landmark and semilandmark
+  data, test for shape differences among species, compute species mean
+  shapes, and measure phylogenetic signal in those shapes.
+keywords:
+  - Lucinidae
+  - Bivalvia
+  - geometric morphometrics
+  - phylogenetic signal
+  - shell shape
+  - R
